@@ -3,7 +3,16 @@
 > **Dla osoby składającej prezentację:**
 > Każdy slajd ma sekcję **TEKST NA SLAJDZIE** (to, co ma się wyświetlić) oraz **NOTATKI PREZENTERA** (do pola notatek, nie na slajd).
 > Łacińskie cytaty warto wyróżnić kursywą lub innym kolorem. Sugestie grafik w nawiasach kwadratowych.
-> Szacowany czas: ok. 15–20 minut (18 slajdów).
+> **Wariant pełny:** ok. 55–65 minut (23 slajdy), przy spokojnym tempie i krótkich wypowiedziach klasy.
+> **Wariant awaryjny:** jeśli dyskusje się przedłużą, pomiń slajd 4 oraz skróć slajdy 14 i 16.
+>
+> **Orientacyjny podział czasu:**
+> - slajdy 1–4: wprowadzenie – 8 minut,
+> - slajdy 5–7: definicja, dobro i trzy warunki – 12 minut,
+> - slajdy 8–13: rozwinięcie teorii Tomasza – 18 minut,
+> - slajdy 14–16: kwestie problemowe i sztuka – 9 minut,
+> - slajdy 17–21: zastosowanie teorii – 13 minut,
+> - slajdy 22–23: podsumowanie i dyskusja – 5–10 minut.
 
 ---
 
@@ -59,24 +68,24 @@ Badacze (np. Umberto Eco) zrekonstruowali z tych fragmentów spójną koncepcję
 
 ---
 
-## Slajd 4 – Źródła inspiracji
+## Slajd 4 – Gdzie Tomasz pisze o pięknie?
 
 **TEKST NA SLAJDZIE**
 
-> - **Arystoteles** – ład, proporcja, określoność
-> - **Augustyn** – liczba i harmonia
-> - **Pseudo-Dionizy** – piękno jako światło
-> - **Albert Wielki** – „blask formy”
+> - *Summa theologiae* I, q. 5 – piękno i dobro
+> - *Summa theologiae* I, q. 39 – warunki piękna
+> - *Summa theologiae* I-II, q. 27 – piękno i poznanie
+> - *Summa theologiae* II-II, q. 145 – piękno duchowe
 
 **NOTATKI PREZENTERA**
 
-Tomasz nie zaczynał od zera – łączy kilka tradycji:
-- Arystoteles w *Metafizyce* wymienia jako główne formy piękna ład, symetrię i określoność.
-- Augustyn (pod wpływem pitagorejczyków) widział piękno w liczbie, równości i harmonii części.
-- Pseudo-Dionizy Areopagita (ok. V/VI w.), przez którego przenika wpływ neoplatonizmu, mówi o pięknie jako o „harmonii i blasku” pochodzącym od Boga.
-- Albert Wielki, nauczyciel Tomasza, w komentarzu do Dionizego rozwinął ideę piękna jako blasku (*splendor*) formy jaśniejącej w materii.
+Zamiast budować osobną teorię estetyczną, Tomasz mówi o pięknie podczas rozwiązywania konkretnych problemów filozoficznych i teologicznych. To ważna wskazówka interpretacyjna: jego pogląd trzeba odtworzyć z kilku artykułów.
 
-Tomasz łączy wątek „matematyczny” (proporcja) z wątkiem „świetlnym” (blask).
+W części pierwszej *Summy* pyta o dobro oraz o osoby Trójcy. W części pierwszej drugiej części analizuje miłość i pyta, co ją wywołuje. W części drugiej drugiej części rozważa cnoty oraz godziwość. Za każdym razem piękno pojawia się w innym związku: z dobrem, poznaniem, formą, miłością i moralnością.
+
+Krótko wyjaśnij zapis bibliograficzny: „I, q. 5, a. 4, ad 1” znaczy: część pierwsza, kwestia piąta, artykuł czwarty, odpowiedź na pierwszy zarzut. Artykuły Tomasza mają uporządkowaną budowę: pytanie, zarzuty, argument przeciwny, właściwa odpowiedź i odpowiedzi na zarzuty. Dzięki temu możemy dokładnie wskazać, gdzie pada dana teza.
+
+**Pytanie do klasy (1 minuta):** Czy fakt, że Tomasz nie napisał traktatu o estetyce, oznacza, że nie miał spójnego poglądu na piękno? Po 2–3 odpowiedziach zapowiedz, że sprawdzimy spójność jego rozproszonych wypowiedzi.
 
 ---
 
@@ -301,26 +310,155 @@ Ciekawostka: Tomasz zauważa, że obraz nazywa się pięknym, gdy doskonale prze
 
 ---
 
-## Slajd 16 – Recepcja
+## Slajd 16 – Jak czytać argument Tomasza?
 
 **TEKST NA SLAJDZIE**
 
-> - **J. Maritain** – *Art et scolastique* (1920)
-> - **J. Joyce** – *Portret artysty z czasów młodości*
-> - **U. Eco** – praca doktorska o estetyce Tomasza
-> - **W. Tatarkiewicz** – *Historia estetyki*
+> **Rzecz ma formę i porządek**
+> ↓
+> **Poznający ujmuje ten porządek**
+> ↓
+> **Samo poznanie sprawia przyjemność**
+> ↓
+> **Rzecz zostaje nazwana piękną**
 
 **NOTATKI PREZENTERA**
 
-Koncepcja Tomasza okazała się bardzo żywotna w XX wieku:
-- **Jacques Maritain** w *Art et scolastique* zastosował tomistyczne pojęcia do sztuki nowoczesnej; jego książka wpłynęła na wielu artystów.
-- **James Joyce** – bohater *Portretu artysty z czasów młodości*, Stephen Dedalus, buduje własną teorię estetyczną na trzech warunkach Tomasza (po angielsku: *wholeness, harmony, radiance* – całość, harmonia, blask). To chyba najbardziej znane „literackie” użycie Tomasza.
-- **Umberto Eco** napisał pracę doktorską o problemie estetycznym u Tomasza (wyd. 1956, ang. *The Aesthetics of Thomas Aquinas*, 1988). Później rozwinął temat w *Sztuce i pięknie w średniowieczu*.
-- **Władysław Tatarkiewicz** omawia Tomasza w II tomie *Historii estetyki* (*Estetyka średniowieczna*) – dobre źródło po polsku.
+Ten schemat zbiera wcześniejsze elementy w jeden argument. Piękno nie jest u Tomasza wyłącznie cechą przedmiotu ani wyłącznie stanem odbiorcy.
+
+Po stronie rzeczy musi istnieć podstawa: forma, pełnia i właściwy porządek. Po stronie człowieka potrzebna jest zdolność poznawcza, która ten porządek ujmuje. Skutkiem spotkania uporządkowanej rzeczy z poznającym jest szczególna przyjemność – nie z użycia, lecz z samego poznania.
+
+Dlatego należy unikać dwóch uproszczeń:
+1. **Skrajny subiektywizm:** „piękne jest wszystko, co komukolwiek się podoba”. U Tomasza upodobanie ma rację w poznanej formie rzeczy.
+2. **Prosty obiektywizm:** „piękno to cecha taka jak ciężar”. Piękno zawiera odniesienie do poznającego; coś jest piękne jako zdolne cieszyć w poznaniu.
+
+Tomaszowskie stanowisko można więc ostrożnie nazwać relacyjnym, ale nie relatywistycznym. Relacja zachodzi między realnym porządkiem rzeczy a odpowiednio działającą władzą poznawczą.
+
+**Pytanie do klasy (2 minuty):** Jeśli dwie osoby różnie oceniają ten sam utwór, czy według Tomasza obie muszą mieć rację? Możliwe odpowiedzi: jedna może nie dostrzegać formy; rzecz może być nieproporcjonalna do możliwości odbiorcy; przyjemność zmysłowa może zostać pomylona z pięknem.
 
 ---
 
-## Slajd 17 – Podsumowanie
+## Slajd 17 – Studium przypadku: katedra
+
+**TEKST NA SLAJDZIE**
+
+> **Czy katedra jest piękna według Tomasza?**
+>
+> - *integritas* – pełnia całości
+> - *proportio* – zgodność części
+> - *claritas* – czytelność i światło
+>
+> [grafika: wnętrze gotyckiej katedry]
+
+**NOTATKI PREZENTERA**
+
+Zastosujmy trzy warunki do konkretnego obiektu. Tomasz nie podaje gotowej analizy katedry, więc zaznacz, że jest to zastosowanie jego kategorii, a nie cytat z niego.
+
+**Integritas:** budowla ma wszystkie elementy potrzebne do pełnienia swojej funkcji; tworzy zamkniętą całość. Nie znaczy to, że musi być ogromna albo bogato zdobiona.
+
+**Proportio:** części konstrukcji pozostają we właściwych stosunkach, ale proporcja oznacza też zgodność z celem. Świątynia ma umożliwiać liturgię, zgromadzenie ludzi i kierować uwagę ku sacrum. Piękno nie może niszczyć użyteczności – przypomnij przykład piły ze szkła.
+
+**Claritas:** światło witraży jest przykładem dosłownym. W szerszym sensie forma budowli powinna być czytelna: patrzący rozpoznaje jej porządek i przeznaczenie.
+
+**Aktywność (3 minuty):** Poproś klasę, aby wskazała po jednym konkretnym elemencie fotografii odpowiadającym każdemu warunkowi. Dopytuj: czy bogactwo dekoracji pomaga w claritas, czy może zaciemnić formę?
+
+---
+
+## Slajd 18 – Studium przypadku: brzydki przedmiot na pięknym obrazie
+
+**TEKST NA SLAJDZIE**
+
+> Obraz może być piękny,
+> nawet gdy przedstawia rzecz brzydką
+>
+> **Piękno rzeczy ≠ piękno przedstawienia**
+>
+> — *Summa theologiae* I, q. 39, a. 8
+
+**NOTATKI PREZENTERA**
+
+Tomasz podaje bardzo ważny przykład: obraz nazywamy pięknym, jeśli doskonale przedstawia rzecz, nawet rzecz brzydką. Oznacza to, że kryterium piękna dzieła nie musi być uroda jego tematu.
+
+Forma przedstawienia może mieć integralność, proporcję i claritas, choć przedstawiony człowiek, potwór albo scena budzą odrazę. Dzieło ujawnia prawdę o swoim przedmiocie i dzięki trafności przedstawienia cieszy poznanie.
+
+To pozwala uniknąć naiwnego wniosku, że sztuka powinna pokazywać wyłącznie rzeczy przyjemne. U Tomasza istnieją różne poziomy formy: forma przedstawionego przedmiotu oraz forma samego przedstawienia.
+
+**Pytanie do klasy (2 minuty):** Czy dobry film o wojnie może być piękny, mimo że pokazuje cierpienie? Poproś o uzasadnienie odpowiedzi za pomocą trzech warunków Tomasza, a nie tylko osobistego gustu.
+
+---
+
+## Slajd 19 – Studium przypadku: Nike z Samotraki
+
+**TEKST NA SLAJDZIE**
+
+> Brak głowy i ramion:
+> **brzydota czy piękno?**
+>
+> - integralność pierwotna
+> - integralność obecna
+> - rola poznającego
+>
+> [grafika: Nike z Samotraki]
+
+**NOTATKI PREZENTERA**
+
+Ten przykład testuje pogląd Tomasza. Zgodnie z jego stwierdzeniem, że rzeczy uszkodzone są przez sam brak brzydkie, posąg utracił integralność. Nie ma części, które należały do pierwotnej formy dzieła.
+
+Nie trzeba jednak od razu twierdzić, że według Tomasza nie może w nim pozostać żadne piękno. Zachowane partie nadal mogą mieć proporcję i claritas. Możemy także poznawczo odtworzyć zamysł całości. Przedmiot może być piękny pod jednym względem, a mieć brak pod innym.
+
+Trzeba odróżnić dwa sądy:
+- „uszkodzenie samo w sobie jest piękne” – trudne do pogodzenia z tekstem Tomasza;
+- „uszkodzony przedmiot zachował wiele piękna” – możliwe dzięki zachowanej formie.
+
+**Mini-debata (3 minuty):** Jedna strona broni tezy „brak niszczy piękno”, druga „brak może współtworzyć piękno”. Każda strona ma użyć przynajmniej jednego pojęcia: integritas, proportio albo claritas. Na końcu wskaż, która argumentacja jest bliższa samemu Tomaszowi.
+
+---
+
+## Slajd 20 – Piękno człowieka: ciało i dusza
+
+**TEKST NA SLAJDZIE**
+
+> **Ciało:** odpowiednia proporcja członków
+>
+> **Dusza:** czyny uporządkowane światłem rozumu
+>
+> Pełne piękno człowieka ma także wymiar moralny
+
+**NOTATKI PREZENTERA**
+
+Dla Tomasza człowiek jest jednością duszy i ciała. Można więc mówić zarówno o pięknie cielesnym, jak i duchowym. Piękno ciała polega na właściwej proporcji członków i pewnym blasku barwy. Nie wyczerpuje to jednak piękna osoby.
+
+W *Summie* II-II, q. 145, a. 2 Tomasz pisze, że piękno duchowe polega na dobrym uporządkowaniu postępowania zgodnie z jasnością rozumu. Człowiek piękny duchowo pozwala, by rozum porządkował pragnienia i działania. W takim ujęciu cnota ma strukturę estetyczną: jedność życia odpowiada integralności, właściwy ład uczuć odpowiada proporcji, a kierowanie się rozumem – claritas.
+
+Nie chodzi o to, że dobry człowiek zawsze wygląda atrakcyjnie. Tomasz rozróżnia poziom cielesny i duchowy, a duchowy uważa za wyższy. Piękno moralne można rozpoznać w spójności postępowania, umiarze i działaniu odpowiednim do sytuacji.
+
+**Pytanie do klasy (2 minuty):** Czy można nazwać pięknym czyn, którego nikt nie widział? Dla Tomasza tak: jego porządek jest realny, nawet jeśli nie został aktualnie poznany przez innych.
+
+---
+
+## Slajd 21 – Eksperyment myślowy Tomasza: piła ze szkła
+
+**TEKST NA SLAJDZIE**
+
+> Piła z żelaza czy ze szkła?
+>
+> **Piękno nie może być oderwane od natury i celu rzeczy**
+>
+> *Forma powinna odpowiadać funkcji*
+
+**NOTATKI PREZENTERA**
+
+W *Summie* I, q. 91, a. 3 Tomasz rozważa zasadę, że twórca dobiera materię odpowiednią do formy i celu. Piła ma ciąć, dlatego żelazo jest dla niej właściwsze niż szkło, nawet jeśli szkło mogłoby wydawać się materiałem bardziej efektownym.
+
+Przykład pokazuje, że Tomasz nie utożsamia piękna z dekoracyjnością, luksusem ani powierzchownym wyglądem. Rzecz jest dobrze uformowana wtedy, gdy jej części i materiał pozostają w proporcji do natury oraz działania. To łączy estetykę z metafizycznym przekonaniem, że formy rzeczy określają ich sposób istnienia i cele.
+
+Można podać współczesne odpowiedniki: efektowne krzesło, na którym nie da się siedzieć; strona internetowa tak ozdobna, że nie da się jej obsługiwać; budynek piękny na zdjęciu, lecz nieprzyjazny dla użytkowników. U Tomasza byłyby to przypadki naruszenia należnej proporcji.
+
+**Aktywność (3 minuty):** Poproś o 2–3 współczesne przykłady „piły ze szkła”. Przy każdym zapytaj: jaki jest cel rzeczy, jaki element burzy proporcję i czy obiekt mimo tego może być piękny pod innym względem?
+
+---
+
+## Slajd 22 – Podsumowanie
 
 **TEKST NA SLAJDZIE**
 
@@ -341,7 +479,7 @@ Ostatnia myśl: choć Tomasz poświęcił pięknu niewiele miejsca, jego kilka z
 
 ---
 
-## Slajd 18 – Pytania do dyskusji
+## Slajd 23 – Pytania do dyskusji
 
 **TEKST NA SLAJDZIE**
 

@@ -198,6 +198,54 @@
       pointer-events: none;
     }
 
+    .cite-decoder {
+      display: flex;
+      justify-content: center;
+      gap: 0.4em;
+      margin-top: 1em;
+      font-family: var(--r-heading-font);
+    }
+    .cite-decoder span {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 3.6em;
+      padding: 0.25em 0.6em;
+      border: 1px solid var(--gold-soft);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.035);
+    }
+    .cite-decoder b { color: var(--gold); font-size: 0.8em; }
+    .cite-decoder small {
+      font-family: var(--r-main-font);
+      font-size: 0.45em;
+      color: var(--muted);
+    }
+
+    .equation {
+      margin-top: 1em;
+      font-family: var(--r-heading-font);
+      font-size: 1.05em;
+      color: #f6dc9a;
+    }
+    .equation .neq { color: var(--crimson); padding: 0 0.3em; }
+
+    /* Photo slot: shows the image if the file exists, otherwise the SVG fallback. */
+    .photo { margin: 0; text-align: center; }
+    .reveal section .photo img {
+      max-height: 440px;
+      max-width: 100%;
+      margin: 0;
+      border: 2px solid var(--gold);
+      border-radius: 6px;
+      box-shadow: 0 0 30px rgba(201, 162, 74, 0.2);
+    }
+    .photo .fallback { display: none; }
+    .photo.missing img { display: none; }
+    .photo.missing .fallback { display: block; }
+    .photo.missing .credit { display: none; }
+    .photo figcaption { margin-top: 0.3em; font-size: 0.42em; color: var(--muted); }
+
     .biblio { font-size: 0.6em; text-align: left; }
     .biblio li { margin: 0.35em 0; }
 
@@ -313,6 +361,7 @@
           </div>
         </div>
         <aside class="notes">
+          <p><strong>⏱ Blok 1 (slajdy 1–4): wprowadzenie – ok. 8 minut.</strong> Całość w wariancie pełnym: 55–65 minut. Jeśli dyskusje się przedłużą: pomiń slajd 4, skróć slajdy 14 i 16.</p>
           <p>Przywitanie. Zapowiedź tematu: zobaczymy, jak średniowieczny teolog i filozof rozumiał piękno, choć nigdy nie napisał osobnego traktatu o estetyce.</p>
           <p>Cytat w podtytule to najsłynniejsze zdanie Tomasza o pięknie: „pięknymi nazywa się te rzeczy, które oglądane się podobają”. Wrócimy do niego za chwilę.</p>
           <p>Obraz: Carlo Crivelli, fragment ołtarza Demidoff (1476, National Gallery w Londynie). Atrybuty Tomasza: model kościoła (filar Kościoła), otwarta księga (uczony, doktor Kościoła) i promieniste słońce na piersi – symbol mądrości. Złoto i blask tła dobrze zapowiadają późniejsze <em>claritas</em>.</p>
@@ -356,24 +405,27 @@
         </aside>
       </section>
 
-      <!-- 4. Źródła inspiracji -->
+      <!-- 4. Gdzie Tomasz pisze o pięknie? -->
       <section>
-        <h2>Źródła inspiracji</h2>
+        <h2>Gdzie Tomasz pisze o pięknie?</h2>
         <ul>
-          <li class="fragment"><strong>Arystoteles</strong> – ład, proporcja, określoność</li>
-          <li class="fragment"><strong>Augustyn</strong> – liczba i harmonia</li>
-          <li class="fragment"><strong>Pseudo-Dionizy</strong> – piękno jako światło</li>
-          <li class="fragment"><strong>Albert Wielki</strong> – „blask formy”</li>
+          <li class="fragment"><em>Summa theologiae</em> I, q.&nbsp;5 – <strong>piękno i dobro</strong></li>
+          <li class="fragment"><em>Summa theologiae</em> I, q.&nbsp;39 – <strong>warunki piękna</strong></li>
+          <li class="fragment"><em>Summa theologiae</em> I-II, q.&nbsp;27 – <strong>piękno i poznanie</strong></li>
+          <li class="fragment"><em>Summa theologiae</em> II-II, q.&nbsp;145 – <strong>piękno duchowe</strong></li>
         </ul>
+        <div class="cite-decoder fragment">
+          <span><b>I</b><small>część</small></span>
+          <span><b>q. 5</b><small>kwestia</small></span>
+          <span><b>a. 4</b><small>artykuł</small></span>
+          <span><b>ad 1</b><small>odp. na zarzut</small></span>
+        </div>
         <aside class="notes">
-          <p>Tomasz nie zaczynał od zera – łączy kilka tradycji:</p>
-          <ul>
-            <li>Arystoteles w <em>Metafizyce</em> wymienia jako główne formy piękna ład, symetrię i określoność.</li>
-            <li>Augustyn (pod wpływem pitagorejczyków) widział piękno w liczbie, równości i harmonii części.</li>
-            <li>Pseudo-Dionizy Areopagita (ok. V/VI w.), przez którego przenika wpływ neoplatonizmu, mówi o pięknie jako o „harmonii i blasku” pochodzącym od Boga.</li>
-            <li>Albert Wielki, nauczyciel Tomasza, w komentarzu do Dionizego rozwinął ideę piękna jako blasku (<em>splendor</em>) formy jaśniejącej w materii.</li>
-          </ul>
-          <p>Tomasz łączy wątek „matematyczny” (proporcja) z wątkiem „świetlnym” (blask).</p>
+          <p><strong>Wariant awaryjny: ten slajd można pominąć.</strong></p>
+          <p>Zamiast budować osobną teorię estetyczną, Tomasz mówi o pięknie podczas rozwiązywania konkretnych problemów filozoficznych i teologicznych. To ważna wskazówka interpretacyjna: jego pogląd trzeba odtworzyć z kilku artykułów.</p>
+          <p>W części pierwszej <em>Summy</em> pyta o dobro oraz o osoby Trójcy. W części pierwszej drugiej części analizuje miłość i pyta, co ją wywołuje. W części drugiej drugiej części rozważa cnoty oraz godziwość. Za każdym razem piękno pojawia się w innym związku: z dobrem, poznaniem, formą, miłością i moralnością.</p>
+          <p>Krótko wyjaśnij zapis bibliograficzny (pokazany na dole slajdu): „I, q. 5, a. 4, ad 1” znaczy: część pierwsza, kwestia piąta, artykuł czwarty, odpowiedź na pierwszy zarzut. Artykuły Tomasza mają uporządkowaną budowę: pytanie, zarzuty, argument przeciwny, właściwa odpowiedź i odpowiedzi na zarzuty. Dzięki temu możemy dokładnie wskazać, gdzie pada dana teza.</p>
+          <p><strong>Pytanie do klasy (1 minuta):</strong> Czy fakt, że Tomasz nie napisał traktatu o estetyce, oznacza, że nie miał spójnego poglądu na piękno? Po 2–3 odpowiedziach zapowiedz, że sprawdzimy spójność jego rozproszonych wypowiedzi.</p>
         </aside>
       </section>
 
@@ -386,6 +438,7 @@
           <span class="source">— <em>Summa theologiae</em> I, q. 5, a. 4 ad 1</span>
         </blockquote>
         <aside class="notes">
+          <p><strong>⏱ Blok 2 (slajdy 5–7): definicja, dobro i trzy warunki – ok. 12 minut.</strong></p>
           <p>To najczęściej cytowane zdanie Tomasza o pięknie. Warto zwrócić uwagę na dwa elementy:</p>
           <ol>
             <li><strong>„visa” – oglądane</strong>: chodzi szerzej o <em>poznanie</em>, ujęcie przez zmysły i intelekt, nie tylko o wzrok. W innym miejscu Tomasz pisze o „oglądzie lub poznaniu” (<em>aspectus seu cognitio</em>).</li>
@@ -465,6 +518,7 @@
           </svg>
         </div>
         <aside class="notes">
+          <p><strong>⏱ Blok 3 (slajdy 8–13): rozwinięcie teorii Tomasza – ok. 18 minut.</strong></p>
           <p>Integralność oznacza, że rzeczy nie brakuje niczego, co powinna mieć zgodnie ze swoją naturą. Człowiek bez ręki czy zniszczony posąg są – w tym sensie – mniej piękne, bo czegoś im brakuje.</p>
           <p>Ważne: nie chodzi o „mieć jak najwięcej”, tylko o pełnię <em>względem tego, czym rzecz ma być</em>. Miarą jest forma, czyli natura rzeczy. Brzydota jest więc czymś w rodzaju braku – podobnie jak zło u Tomasza jest brakiem dobra.</p>
           <p>Można zapytać słuchaczy: co z Nike z Samotraki? Dziś uważamy ją za piękną mimo braków – to dobry punkt do dyskusji na końcu.</p>
@@ -586,6 +640,7 @@
         </div>
         <p class="fragment" style="margin-top:1em">Spór interpretatorów trwa</p>
         <aside class="notes">
+          <p><strong>⏱ Blok 4 (slajdy 14–16): kwestie problemowe i sztuka – ok. 9 minut.</strong> Wariant awaryjny: skróć ten slajd (tylko teza i otwarty spór, bez nazwisk).</p>
           <p>Transcendentalia to najogólniejsze własności przysługujące każdemu bytowi jako bytowi: byt, rzecz, jedno, coś, prawda, dobro. Każdy byt jest – w pewnym sensie – jedny, prawdziwy i dobry.</p>
           <p>Problem: Tomasz w swojej klasycznej liście transcendentaliów (<em>De veritate</em> q. 1, a. 1) <strong>nie wymienia piękna</strong>. Mimo to wielu tomistów XX w. (np. Jacques Maritain) uznało piękno za transcendentalium – „blask wszystkich transcendentaliów razem wziętych”.</p>
           <p>Inni badacze, np. Jan Aertsen, twierdzą, że u Tomasza piękno nie jest osobnym transcendentalium, lecz odmianą dobra (dobra w odniesieniu do poznania). Warto pokazać, że to otwarty spór interpretacyjny, a nie rozstrzygnięta kwestia.</p>
@@ -614,39 +669,199 @@
         </aside>
       </section>
 
-      <!-- 16. Recepcja -->
+      <!-- 16. Jak czytać argument Tomasza? -->
       <section>
-        <h2>Recepcja</h2>
-        <div class="cols cols-2">
-          <div class="card fragment">
-            <h3>J. Maritain</h3>
-            <p><em>Art et scolastique</em> (1920)</p>
-          </div>
-          <div class="card fragment">
-            <h3>J. Joyce</h3>
-            <p><em>Portret artysty z czasów młodości</em></p>
-          </div>
-          <div class="card fragment">
-            <h3>U. Eco</h3>
-            <p>praca doktorska o estetyce Tomasza</p>
-          </div>
-          <div class="card fragment">
-            <h3>W. Tatarkiewicz</h3>
-            <p><em>Historia estetyki</em></p>
-          </div>
+        <h2>Jak czytać argument Tomasza?</h2>
+        <div class="flow">
+          <div class="step">Rzecz ma <strong>formę i porządek</strong></div>
+          <div class="arrow fragment" data-fragment-index="1">▼</div>
+          <div class="step fragment" data-fragment-index="1">Poznający <strong>ujmuje</strong> ten porządek</div>
+          <div class="arrow fragment" data-fragment-index="2">▼</div>
+          <div class="step fragment" data-fragment-index="2">Samo poznanie sprawia <strong>przyjemność</strong></div>
+          <div class="arrow fragment" data-fragment-index="3">▼</div>
+          <div class="step fragment" data-fragment-index="3">Rzecz zostaje nazwana <strong>piękną</strong></div>
         </div>
         <aside class="notes">
-          <p>Koncepcja Tomasza okazała się bardzo żywotna w XX wieku:</p>
-          <ul>
-            <li><strong>Jacques Maritain</strong> w <em>Art et scolastique</em> zastosował tomistyczne pojęcia do sztuki nowoczesnej; jego książka wpłynęła na wielu artystów.</li>
-            <li><strong>James Joyce</strong> – bohater <em>Portretu artysty z czasów młodości</em>, Stephen Dedalus, buduje własną teorię estetyczną na trzech warunkach Tomasza (po angielsku: <em>wholeness, harmony, radiance</em> – całość, harmonia, blask). To chyba najbardziej znane „literackie” użycie Tomasza.</li>
-            <li><strong>Umberto Eco</strong> napisał pracę doktorską o problemie estetycznym u Tomasza (wyd. 1956, ang. <em>The Aesthetics of Thomas Aquinas</em>, 1988). Później rozwinął temat w <em>Sztuce i pięknie w średniowieczu</em>.</li>
-            <li><strong>Władysław Tatarkiewicz</strong> omawia Tomasza w II tomie <em>Historii estetyki</em> (<em>Estetyka średniowieczna</em>) – dobre źródło po polsku.</li>
-          </ul>
+          <p><strong>Wariant awaryjny: skróć ten slajd</strong> (omów sam schemat, pomiń pytanie do klasy).</p>
+          <p>Ten schemat zbiera wcześniejsze elementy w jeden argument. Piękno nie jest u Tomasza wyłącznie cechą przedmiotu ani wyłącznie stanem odbiorcy.</p>
+          <p>Po stronie rzeczy musi istnieć podstawa: forma, pełnia i właściwy porządek. Po stronie człowieka potrzebna jest zdolność poznawcza, która ten porządek ujmuje. Skutkiem spotkania uporządkowanej rzeczy z poznającym jest szczególna przyjemność – nie z użycia, lecz z samego poznania.</p>
+          <p>Dlatego należy unikać dwóch uproszczeń:</p>
+          <ol>
+            <li><strong>Skrajny subiektywizm:</strong> „piękne jest wszystko, co komukolwiek się podoba”. U Tomasza upodobanie ma rację w poznanej formie rzeczy.</li>
+            <li><strong>Prosty obiektywizm:</strong> „piękno to cecha taka jak ciężar”. Piękno zawiera odniesienie do poznającego; coś jest piękne jako zdolne cieszyć w poznaniu.</li>
+          </ol>
+          <p>Tomaszowskie stanowisko można więc ostrożnie nazwać relacyjnym, ale nie relatywistycznym. Relacja zachodzi między realnym porządkiem rzeczy a odpowiednio działającą władzą poznawczą.</p>
+          <p><strong>Pytanie do klasy (2 minuty):</strong> Jeśli dwie osoby różnie oceniają ten sam utwór, czy według Tomasza obie muszą mieć rację? Możliwe odpowiedzi: jedna może nie dostrzegać formy; rzecz może być nieproporcjonalna do możliwości odbiorcy; przyjemność zmysłowa może zostać pomylona z pięknem.</p>
         </aside>
       </section>
 
-      <!-- 17. Podsumowanie -->
+      <!-- 17. Studium przypadku: katedra -->
+      <section>
+        <p class="kicker">Studium przypadku</p>
+        <h2>Katedra</h2>
+        <div class="cols cols-2">
+          <div>
+            <p><strong>Czy katedra jest piękna według Tomasza?</strong></p>
+            <ul>
+              <li class="fragment"><span class="latin">integritas</span> – pełnia całości</li>
+              <li class="fragment"><span class="latin">proportio</span> – zgodność części</li>
+              <li class="fragment"><span class="latin">claritas</span> – czytelność i światło</li>
+            </ul>
+          </div>
+          <figure class="photo">
+            <img src="katedra.jpg" alt="Wnętrze gotyckiej katedry" onerror="this.parentElement.classList.add('missing')">
+            <svg class="fallback art" viewBox="0 0 200 300" role="img" aria-label="Gotyckie okno z witrażem">
+              <defs>
+                <linearGradient id="glass-a" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#c9a24a" stop-opacity="0.8"/>
+                  <stop offset="0.45" stop-color="#3a6fb5" stop-opacity="0.75"/>
+                  <stop offset="1" stop-color="#a8324a" stop-opacity="0.75"/>
+                </linearGradient>
+                <linearGradient id="glass-b" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#c9a24a" stop-opacity="0.8"/>
+                  <stop offset="0.45" stop-color="#a8324a" stop-opacity="0.75"/>
+                  <stop offset="1" stop-color="#3a6fb5" stop-opacity="0.75"/>
+                </linearGradient>
+              </defs>
+              <path d="M20 296 V130 A160 160 0 0 1 100 4 A160 160 0 0 1 180 130 V296 Z" fill="#1a1829" stroke="#c9a24a" stroke-width="3"/>
+              <path d="M35 286 V150 A60 60 0 0 1 65 92 A60 60 0 0 1 95 150 V286 Z" fill="url(#glass-a)" stroke="#c9a24a" stroke-width="2"/>
+              <path d="M105 286 V150 A60 60 0 0 1 135 92 A60 60 0 0 1 165 150 V286 Z" fill="url(#glass-b)" stroke="#c9a24a" stroke-width="2"/>
+              <g stroke="#c9a24a" stroke-width="1.2" stroke-opacity="0.8">
+                <line x1="35" y1="170" x2="95" y2="170"/><line x1="105" y1="170" x2="165" y2="170"/>
+                <line x1="35" y1="210" x2="95" y2="210"/><line x1="105" y1="210" x2="165" y2="210"/>
+                <line x1="35" y1="250" x2="95" y2="250"/><line x1="105" y1="250" x2="165" y2="250"/>
+                <line x1="65" y1="92" x2="65" y2="286"/><line x1="135" y1="92" x2="135" y2="286"/>
+              </g>
+              <use href="#rose-window" x="74" y="30" width="52" height="52"/>
+            </svg>
+            <figcaption>
+              <span class="credit">Katedra Notre-Dame w Amiens, nawa główna · fot. David Iliff (Diliff), CC BY-SA 3.0, Wikimedia Commons</span>
+              <span class="fallback">Dodaj zdjęcie jako <code>katedra.jpg</code></span>
+            </figcaption>
+          </figure>
+        </div>
+        <aside class="notes">
+          <p><strong>⏱ Blok 5 (slajdy 17–21): zastosowanie teorii – ok. 13 minut.</strong></p>
+          <p>Zastosujmy trzy warunki do konkretnego obiektu. Tomasz nie podaje gotowej analizy katedry, więc zaznacz, że jest to zastosowanie jego kategorii, a nie cytat z niego.</p>
+          <p>Na zdjęciu: katedra Notre-Dame w Amiens, budowana głównie w latach 1220–1270 – dokładnie za życia Tomasza (1225–1274). Ma jedną z najwyższych naw gotyckich we Francji (ok. 42 m).</p>
+          <p><strong>Integritas:</strong> budowla ma wszystkie elementy potrzebne do pełnienia swojej funkcji; tworzy zamkniętą całość. Nie znaczy to, że musi być ogromna albo bogato zdobiona.</p>
+          <p><strong>Proportio:</strong> części konstrukcji pozostają we właściwych stosunkach, ale proporcja oznacza też zgodność z celem. Świątynia ma umożliwiać liturgię, zgromadzenie ludzi i kierować uwagę ku sacrum. Piękno nie może niszczyć użyteczności – przypomnij przykład piły ze szkła.</p>
+          <p><strong>Claritas:</strong> światło witraży jest przykładem dosłownym. W szerszym sensie forma budowli powinna być czytelna: patrzący rozpoznaje jej porządek i przeznaczenie.</p>
+          <p><strong>Aktywność (3 minuty):</strong> Poproś klasę, aby wskazała po jednym konkretnym elemencie fotografii odpowiadającym każdemu warunkowi. Dopytuj: czy bogactwo dekoracji pomaga w claritas, czy może zaciemnić formę?</p>
+        </aside>
+      </section>
+
+      <!-- 18. Studium przypadku: brzydki przedmiot na pięknym obrazie -->
+      <section>
+        <p class="kicker">Studium przypadku</p>
+        <h2>Brzydki przedmiot na pięknym obrazie</h2>
+        <blockquote>
+          <p class="quote-big">Obraz może być piękny,<br>nawet gdy przedstawia rzecz brzydką</p>
+          <span class="source">— <em>Summa theologiae</em> I, q. 39, a. 8</span>
+        </blockquote>
+        <p class="equation fragment">Piękno rzeczy <span class="neq">≠</span> piękno przedstawienia</p>
+        <aside class="notes">
+          <p>Tomasz podaje bardzo ważny przykład: obraz nazywamy pięknym, jeśli doskonale przedstawia rzecz, nawet rzecz brzydką. Oznacza to, że kryterium piękna dzieła nie musi być uroda jego tematu.</p>
+          <p>Forma przedstawienia może mieć integralność, proporcję i claritas, choć przedstawiony człowiek, potwór albo scena budzą odrazę. Dzieło ujawnia prawdę o swoim przedmiocie i dzięki trafności przedstawienia cieszy poznanie.</p>
+          <p>To pozwala uniknąć naiwnego wniosku, że sztuka powinna pokazywać wyłącznie rzeczy przyjemne. U Tomasza istnieją różne poziomy formy: forma przedstawionego przedmiotu oraz forma samego przedstawienia.</p>
+          <p><strong>Pytanie do klasy (2 minuty):</strong> Czy dobry film o wojnie może być piękny, mimo że pokazuje cierpienie? Poproś o uzasadnienie odpowiedzi za pomocą trzech warunków Tomasza, a nie tylko osobistego gustu.</p>
+        </aside>
+      </section>
+
+      <!-- 19. Studium przypadku: Nike z Samotraki -->
+      <section>
+        <p class="kicker">Studium przypadku</p>
+        <h2>Nike z Samotraki</h2>
+        <div class="cols cols-2">
+          <div>
+            <p>Brak głowy i ramion:<br><strong>brzydota czy piękno?</strong></p>
+            <ul>
+              <li class="fragment">integralność pierwotna</li>
+              <li class="fragment">integralność obecna</li>
+              <li class="fragment">rola poznającego</li>
+            </ul>
+          </div>
+          <figure class="photo">
+            <img src="nike.jpg" alt="Nike z Samotraki" onerror="this.parentElement.classList.add('missing')">
+            <svg class="fallback art" style="max-height:340px" viewBox="0 0 220 260" role="img" aria-label="Stylizowane skrzydło">
+              <path d="M30 235 C45 150 110 70 205 25 C195 80 180 120 155 150 C128 182 88 210 30 235 Z"
+                    fill="#c9a24a" fill-opacity="0.14" stroke="#c9a24a" stroke-width="2.5" stroke-linejoin="round"/>
+              <g fill="none" stroke="#c9a24a" stroke-width="1.4" stroke-opacity="0.8" stroke-linecap="round">
+                <path d="M42 222 C90 160 140 100 198 36"/>
+                <path d="M55 214 C100 175 140 140 178 104"/>
+                <path d="M70 205 C105 182 135 162 162 140"/>
+                <path d="M88 196 C112 184 130 172 146 160"/>
+              </g>
+              <path d="M30 235 L20 255 H120" fill="none" stroke="#c9a24a" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.6"/>
+            </svg>
+            <figcaption>
+              <span class="credit">Nike z Samotraki, Luwr · fot. Shonagon, CC0, Wikimedia Commons</span>
+              <span class="fallback">Dodaj zdjęcie jako <code>nike.jpg</code></span>
+            </figcaption>
+          </figure>
+        </div>
+        <aside class="notes">
+          <p>Na zdjęciu: Nike z Samotraki, rzeźba hellenistyczna z ok. 190 r. p.n.e., odkryta w 1863 r., dziś na szczycie schodów Daru w Luwrze.</p>
+          <p>Ten przykład testuje pogląd Tomasza. Zgodnie z jego stwierdzeniem, że rzeczy uszkodzone są przez sam brak brzydkie, posąg utracił integralność. Nie ma części, które należały do pierwotnej formy dzieła.</p>
+          <p>Nie trzeba jednak od razu twierdzić, że według Tomasza nie może w nim pozostać żadne piękno. Zachowane partie nadal mogą mieć proporcję i claritas. Możemy także poznawczo odtworzyć zamysł całości. Przedmiot może być piękny pod jednym względem, a mieć brak pod innym.</p>
+          <p>Trzeba odróżnić dwa sądy:</p>
+          <ul>
+            <li>„uszkodzenie samo w sobie jest piękne” – trudne do pogodzenia z tekstem Tomasza;</li>
+            <li>„uszkodzony przedmiot zachował wiele piękna” – możliwe dzięki zachowanej formie.</li>
+          </ul>
+          <p><strong>Mini-debata (3 minuty):</strong> Jedna strona broni tezy „brak niszczy piękno”, druga „brak może współtworzyć piękno”. Każda strona ma użyć przynajmniej jednego pojęcia: integritas, proportio albo claritas. Na końcu wskaż, która argumentacja jest bliższa samemu Tomaszowi.</p>
+        </aside>
+      </section>
+
+      <!-- 20. Piękno człowieka: ciało i dusza -->
+      <section>
+        <h2>Piękno człowieka: ciało i dusza</h2>
+        <div class="cols cols-2">
+          <div class="card">
+            <h3>Ciało</h3>
+            <p>odpowiednia proporcja członków</p>
+          </div>
+          <div class="card fragment">
+            <h3>Dusza</h3>
+            <p>czyny uporządkowane światłem rozumu</p>
+          </div>
+        </div>
+        <p class="fragment" style="margin-top:1em">Pełne piękno człowieka ma także <strong>wymiar moralny</strong></p>
+        <aside class="notes">
+          <p>Dla Tomasza człowiek jest jednością duszy i ciała. Można więc mówić zarówno o pięknie cielesnym, jak i duchowym. Piękno ciała polega na właściwej proporcji członków i pewnym blasku barwy. Nie wyczerpuje to jednak piękna osoby.</p>
+          <p>W <em>Summie</em> II-II, q. 145, a. 2 Tomasz pisze, że piękno duchowe polega na dobrym uporządkowaniu postępowania zgodnie z jasnością rozumu. Człowiek piękny duchowo pozwala, by rozum porządkował pragnienia i działania. W takim ujęciu cnota ma strukturę estetyczną: jedność życia odpowiada integralności, właściwy ład uczuć odpowiada proporcji, a kierowanie się rozumem – claritas.</p>
+          <p>Nie chodzi o to, że dobry człowiek zawsze wygląda atrakcyjnie. Tomasz rozróżnia poziom cielesny i duchowy, a duchowy uważa za wyższy. Piękno moralne można rozpoznać w spójności postępowania, umiarze i działaniu odpowiednim do sytuacji.</p>
+          <p><strong>Pytanie do klasy (2 minuty):</strong> Czy można nazwać pięknym czyn, którego nikt nie widział? Dla Tomasza tak: jego porządek jest realny, nawet jeśli nie został aktualnie poznany przez innych.</p>
+        </aside>
+      </section>
+
+      <!-- 21. Eksperyment myślowy: piła ze szkła -->
+      <section>
+        <p class="kicker">Eksperyment myślowy Tomasza</p>
+        <h2>Piła ze szkła</h2>
+        <div class="cols cols-2">
+          <div class="card yes">
+            <div class="mark yes">✓</div>
+            <h3>Piła z żelaza</h3>
+            <p>tnie – materia odpowiada celowi</p>
+          </div>
+          <div class="card no">
+            <div class="mark no">✗</div>
+            <h3>Piła ze szkła</h3>
+            <p>efektowna, ale bezużyteczna</p>
+          </div>
+        </div>
+        <p class="fragment" style="margin-top:0.9em"><strong>Piękno nie może być oderwane od natury i celu rzeczy</strong></p>
+        <p class="latin fragment">Forma powinna odpowiadać funkcji</p>
+        <aside class="notes">
+          <p>W <em>Summie</em> I, q. 91, a. 3 Tomasz rozważa zasadę, że twórca dobiera materię odpowiednią do formy i celu. Piła ma ciąć, dlatego żelazo jest dla niej właściwsze niż szkło, nawet jeśli szkło mogłoby wydawać się materiałem bardziej efektownym.</p>
+          <p>Przykład pokazuje, że Tomasz nie utożsamia piękna z dekoracyjnością, luksusem ani powierzchownym wyglądem. Rzecz jest dobrze uformowana wtedy, gdy jej części i materiał pozostają w proporcji do natury oraz działania. To łączy estetykę z metafizycznym przekonaniem, że formy rzeczy określają ich sposób istnienia i cele.</p>
+          <p>Można podać współczesne odpowiedniki: efektowne krzesło, na którym nie da się siedzieć; strona internetowa tak ozdobna, że nie da się jej obsługiwać; budynek piękny na zdjęciu, lecz nieprzyjazny dla użytkowników. U Tomasza byłyby to przypadki naruszenia należnej proporcji.</p>
+          <p><strong>Aktywność (3 minuty):</strong> Poproś o 2–3 współczesne przykłady „piły ze szkła”. Przy każdym zapytaj: jaki jest cel rzeczy, jaki element burzy proporcję i czy obiekt mimo tego może być piękny pod innym względem?</p>
+        </aside>
+      </section>
+
+      <!-- 22. Podsumowanie -->
       <section>
         <h2>Podsumowanie</h2>
         <ul>
@@ -656,6 +871,7 @@
           <li class="fragment">Źródło wszelkiego piękna: <strong>Bóg</strong></li>
         </ul>
         <aside class="notes">
+          <p><strong>⏱ Blok 6 (slajdy 22–23): podsumowanie i dyskusja – 5–10 minut.</strong></p>
           <p>Krótkie zebranie najważniejszych tez:</p>
           <ol>
             <li>Piękno łączy się z poznaniem, a nie z pożądaniem – cieszy samo ujęcie rzeczy.</li>
@@ -667,7 +883,7 @@
         </aside>
       </section>
 
-      <!-- 18. Pytania do dyskusji -->
+      <!-- 23. Pytania do dyskusji -->
       <section>
         <svg class="rose-bg" aria-hidden="true"><use href="#rose-window"/></svg>
         <h2>Pytania do dyskusji</h2>
