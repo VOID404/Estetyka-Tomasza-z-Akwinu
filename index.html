@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piękno według Tomasza z Akwinu</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap">
+
+  <style>
+    :root {
+      --gold: #c9a24a;
+      --gold-soft: rgba(201, 162, 74, 0.35);
+      --parchment: #efe4c8;
+      --muted: #b6a888;
+      --crimson: #a8324a;
+      --azure: #3a6fb5;
+      --ink: #14131f;
+
+      --r-background-color: var(--ink);
+      --r-main-font: "EB Garamond", Georgia, "Times New Roman", serif;
+      --r-main-font-size: 38px;
+      --r-main-color: var(--parchment);
+      --r-heading-font: "Cinzel", "Trajan Pro", Georgia, serif;
+      --r-heading-color: var(--gold);
+      --r-heading-text-transform: none;
+      --r-heading-letter-spacing: 0.02em;
+      --r-heading-font-weight: 700;
+      --r-link-color: var(--gold);
+      --r-link-color-hover: #e6c879;
+      --r-selection-background-color: var(--gold);
+    }
+
+    .reveal-viewport {
+      background: radial-gradient(ellipse at 50% 35%, #2a2640 0%, #1a1829 55%, var(--ink) 100%);
+    }
+
+    .reveal h1 { font-size: 2.1em; line-height: 1.15; }
+    .reveal h2 { font-size: 1.45em; margin-bottom: 0.7em; }
+    .reveal h2::after {
+      content: "";
+      display: block;
+      width: 5em;
+      height: 2px;
+      margin: 0.35em auto 0;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .reveal ul, .reveal ol { display: block; margin-left: 1.2em; }
+    .reveal li { margin: 0.3em 0; }
+    .reveal ul li::marker { color: var(--gold); }
+    .reveal ol li::marker { color: var(--gold); font-family: var(--r-heading-font); }
+    .reveal strong { color: #f6dc9a; font-weight: 600; }
+
+    .latin { font-style: italic; color: var(--gold); }
+    .muted { color: var(--muted); }
+    .small { font-size: 0.7em; }
+    .kicker {
+      font-family: var(--r-heading-font);
+      font-size: 0.5em;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.4em;
+    }
+    .authors {
+      margin-top: 1.2em;
+      padding-top: 0.6em;
+      border-top: 1px solid var(--gold-soft);
+      color: var(--muted);
+      font-size: 0.65em;
+      letter-spacing: 0.03em;
+    }
+
+    .title-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.6em;
+      align-items: center;
+      text-align: left;
+    }
+    .title-grid h1 { font-size: 1.75em; margin-bottom: 0.4em; }
+    .title-grid figure { margin: 0; text-align: center; }
+    .reveal section img.portrait {
+      display: block;
+      height: 590px;
+      width: auto;
+      margin: 0;
+      border: 3px solid var(--gold);
+      border-radius: 50% 50% 6px 6px / 33% 33% 6px 6px;
+      background: none;
+      box-shadow: 0 0 40px rgba(201, 162, 74, 0.25);
+    }
+    .title-grid figcaption {
+      margin-top: 0.4em;
+      font-size: 0.42em;
+      color: var(--muted);
+    }
+
+    .reveal blockquote {
+      width: 85%;
+      background: none;
+      box-shadow: none;
+      border-left: 3px solid var(--gold);
+      padding: 0.4em 1em;
+      text-align: left;
+      font-style: normal;
+    }
+    .quote-big { font-size: 1.35em; line-height: 1.3; }
+    .source { display: block; margin-top: 0.8em; font-size: 0.6em; color: var(--muted); }
+
+    .cols { display: grid; gap: 1.1em; align-items: center; text-align: left; }
+    .cols-2 { grid-template-columns: 1fr 1fr; }
+    .cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .cols-text-art { grid-template-columns: 1.6fr 1fr; }
+
+    .card {
+      border: 1px solid var(--gold-soft);
+      border-radius: 8px;
+      padding: 0.7em 0.9em;
+      background: rgba(255, 255, 255, 0.035);
+      text-align: center;
+    }
+    .card h3 {
+      font-size: 0.9em;
+      margin: 0.2em 0 0.3em;
+      color: var(--gold);
+    }
+    .card p { margin: 0; font-size: 0.72em; line-height: 1.35; }
+    .card .icon { width: 3.2em; height: 3.2em; color: var(--gold); }
+    .card.yes { border-color: rgba(201, 162, 74, 0.75); }
+    .card.no  { border-color: rgba(168, 50, 74, 0.6); opacity: 0.9; }
+    .mark { font-family: var(--r-heading-font); font-size: 1.4em; }
+    .mark.yes { color: var(--gold); }
+    .mark.no  { color: var(--crimson); }
+
+    .callout {
+      margin: 1em auto 0;
+      width: fit-content;
+      padding: 0.45em 1.1em;
+      border-radius: 6px;
+      background: rgba(168, 50, 74, 0.18);
+      border: 1px solid rgba(168, 50, 74, 0.55);
+      font-size: 0.85em;
+    }
+
+    .art { width: 100%; max-height: 420px; color: var(--gold); }
+
+    .reveal table { margin: 0 auto; border-collapse: collapse; font-size: 0.95em; }
+    .reveal table th, .reveal table td {
+      padding: 0.45em 1.2em;
+      border-bottom: 1px solid var(--gold-soft);
+      text-align: center;
+    }
+    .reveal table th {
+      font-family: var(--r-heading-font);
+      color: var(--gold);
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .flow { display: flex; flex-direction: column; align-items: center; gap: 0.25em; }
+    .flow .step {
+      padding: 0.35em 1.2em;
+      border: 1px solid var(--gold-soft);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.035);
+      min-width: 60%;
+    }
+    .flow .arrow { color: var(--gold); font-size: 0.9em; line-height: 1; }
+
+    .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5em; }
+    .chip {
+      font-family: var(--r-heading-font);
+      font-size: 0.75em;
+      padding: 0.3em 0.9em;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      color: var(--parchment);
+    }
+    .chip.question {
+      border-style: dashed;
+      color: var(--gold);
+      background: rgba(201, 162, 74, 0.12);
+    }
+
+
+    .rose-bg {
+      position: absolute;
+      width: 560px; height: 560px;
+      right: -160px; bottom: -200px;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    .biblio { font-size: 0.6em; text-align: left; }
+    .biblio li { margin: 0.35em 0; }
+
+    .reveal .slide-number {
+      background: none;
+      color: var(--muted);
+      font-family: var(--r-heading-font);
+    }
+    .reveal .progress { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+  <!-- Reusable SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="rose-window" viewBox="-100 -100 200 200">
+        <circle r="96" fill="none" stroke="#c9a24a" stroke-width="2"/>
+        <circle r="90" fill="none" stroke="#c9a24a" stroke-width="0.8"/>
+        <g fill-opacity="0.6" stroke="#c9a24a" stroke-width="1.2">
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(30)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(90)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(150)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(210)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(270)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#a8324a" transform="rotate(300)"/>
+          <ellipse cx="0" cy="-58" rx="13" ry="28" fill="#3a6fb5" transform="rotate(330)"/>
+        </g>
+        <g fill="#c9a24a" fill-opacity="0.35" stroke="#c9a24a" stroke-width="1">
+          <circle cx="0" cy="-80" r="5" transform="rotate(15)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(45)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(75)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(105)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(135)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(165)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(195)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(225)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(255)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(285)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(315)"/>
+          <circle cx="0" cy="-80" r="5" transform="rotate(345)"/>
+        </g>
+        <circle r="28" fill="#c9a24a" fill-opacity="0.18" stroke="#c9a24a" stroke-width="1.5"/>
+        <g fill="#c9a24a" fill-opacity="0.55">
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(0)"/>
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(60)"/>
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(120)"/>
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(180)"/>
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(240)"/>
+          <ellipse cx="0" cy="-14" rx="5" ry="11" transform="rotate(300)"/>
+        </g>
+        <circle r="4" fill="#c9a24a"/>
+      </symbol>
+
+      <!-- Integritas: a complete, unbroken whole -->
+      <symbol id="ico-integritas" viewBox="-50 -50 100 100">
+        <circle r="40" fill="none" stroke="currentColor" stroke-width="4"/>
+        <circle r="28" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+        <circle r="6" fill="currentColor"/>
+      </symbol>
+
+      <!-- Proportio: Pythagorean consonances 1 : 3/4 : 2/3 : 1/2 -->
+      <symbol id="ico-proportio" viewBox="0 0 100 100">
+        <g fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="2">
+          <rect x="10" y="10" width="14" height="80" rx="2"/>
+          <rect x="32" y="30" width="14" height="60" rx="2"/>
+          <rect x="54" y="36.7" width="14" height="53.3" rx="2"/>
+          <rect x="76" y="50" width="14" height="40" rx="2"/>
+        </g>
+        <line x1="4" y1="92" x2="96" y2="92" stroke="currentColor" stroke-width="3"/>
+      </symbol>
+
+      <!-- Claritas: radiance -->
+      <symbol id="ico-claritas" viewBox="-50 -50 100 100">
+        <circle r="15" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(0)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(30)"/>
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(60)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(90)"/>
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(120)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(150)"/>
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(180)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(210)"/>
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(240)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(270)"/>
+          <line x1="0" y1="-24" x2="0" y2="-44" transform="rotate(300)"/>
+          <line x1="0" y1="-24" x2="0" y2="-36" transform="rotate(330)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- 1. Tytuł -->
+      <section data-transition="fade">
+        <div class="title-grid">
+          <figure>
+            <img class="portrait" src="portrait.jpg" alt="Carlo Crivelli, Święty Tomasz z Akwinu">
+            <figcaption>Carlo Crivelli, <em>Św. Tomasz z Akwinu</em>, 1476</figcaption>
+          </figure>
+          <div>
+            <h1>Piękno według<br>Tomasza z&nbsp;Akwinu</h1>
+            <p class="latin" style="font-size:1.1em">Pulchra sunt quae visa placent</p>
+            <p class="authors">Julia Kubica, Wojciech Nawa · 16/12/2026</p>
+          </div>
+        </div>
+        <aside class="notes">
+          <p>Przywitanie. Zapowiedź tematu: zobaczymy, jak średniowieczny teolog i filozof rozumiał piękno, choć nigdy nie napisał osobnego traktatu o estetyce.</p>
+          <p>Cytat w podtytule to najsłynniejsze zdanie Tomasza o pięknie: „pięknymi nazywa się te rzeczy, które oglądane się podobają”. Wrócimy do niego za chwilę.</p>
+          <p>Obraz: Carlo Crivelli, fragment ołtarza Demidoff (1476, National Gallery w Londynie). Atrybuty Tomasza: model kościoła (filar Kościoła), otwarta księga (uczony, doktor Kościoła) i promieniste słońce na piersi – symbol mądrości. Złoto i blask tła dobrze zapowiadają późniejsze <em>claritas</em>.</p>
+        </aside>
+      </section>
+
+      <!-- 2. Kim był Tomasz? -->
+      <section>
+        <h2>Kim był Tomasz?</h2>
+        <ul>
+          <li>1225–1274</li>
+          <li>Dominikanin, profesor w Paryżu</li>
+          <li>Synteza Arystotelesa i chrześcijaństwa</li>
+          <li>Główne dzieło: <em class="latin">Summa theologiae</em></li>
+        </ul>
+        <aside class="notes">
+          <p>Tomasz urodził się w Roccasecca koło Akwinu we Włoszech. Wbrew rodzinie wstąpił do zakonu dominikanów. Uczył się u Alberta Wielkiego, wykładał na Uniwersytecie Paryskim.</p>
+          <p>Jego wielkim projektem było pogodzenie świeżo odkrytej na Zachodzie filozofii Arystotelesa z teologią chrześcijańską. Najważniejsze dzieła: <em>Summa theologiae</em> i <em>Summa contra gentiles</em>. Kanonizowany w 1323 r., od 1567 r. doktor Kościoła.</p>
+          <p>To ważne dla kontekstu: Tomasz myśli o pięknie zawsze w ramach metafizyki i teologii, a nie jako niezależnej dziedziny.</p>
+        </aside>
+      </section>
+
+      <!-- 3. Czy Tomasz miał „estetykę”? -->
+      <section>
+        <h2>Czy Tomasz miał „estetykę”?</h2>
+        <ul>
+          <li class="fragment">Brak osobnego traktatu o pięknie</li>
+          <li class="fragment">Rozproszone uwagi w różnych dziełach</li>
+          <li class="fragment">Słowo „estetyka” powstaje dopiero w&nbsp;XVIII&nbsp;w.</li>
+        </ul>
+        <aside class="notes">
+          <p>Trzeba być uczciwym: Tomasz nie stworzył „estetyki” w dzisiejszym sensie. Termin „estetyka” wprowadził Alexander Baumgarten w 1750 r. Wypowiedzi Tomasza o pięknie są krótkie i rozsiane po tekstach poświęconych innym tematom – np. dobru, Trójcy Świętej, miłości czy cnocie.</p>
+          <p>Najważniejsze miejsca:</p>
+          <ul>
+            <li><em>Summa theologiae</em> I, q. 5, a. 4 ad 1 (piękno a dobro),</li>
+            <li><em>Summa theologiae</em> I, q. 39, a. 8 (trzy warunki piękna),</li>
+            <li><em>Summa theologiae</em> I-II, q. 27, a. 1 ad 3 (piękno a poznanie),</li>
+            <li><em>Komentarz do „Imion Bożych” Pseudo-Dionizego</em>, rozdz. 4, wykład 5.</li>
+          </ul>
+          <p>Badacze (np. Umberto Eco) zrekonstruowali z tych fragmentów spójną koncepcję – i to ją dziś przedstawimy.</p>
+        </aside>
+      </section>
+
+      <!-- 4. Źródła inspiracji -->
+      <section>
+        <h2>Źródła inspiracji</h2>
+        <ul>
+          <li class="fragment"><strong>Arystoteles</strong> – ład, proporcja, określoność</li>
+          <li class="fragment"><strong>Augustyn</strong> – liczba i harmonia</li>
+          <li class="fragment"><strong>Pseudo-Dionizy</strong> – piękno jako światło</li>
+          <li class="fragment"><strong>Albert Wielki</strong> – „blask formy”</li>
+        </ul>
+        <aside class="notes">
+          <p>Tomasz nie zaczynał od zera – łączy kilka tradycji:</p>
+          <ul>
+            <li>Arystoteles w <em>Metafizyce</em> wymienia jako główne formy piękna ład, symetrię i określoność.</li>
+            <li>Augustyn (pod wpływem pitagorejczyków) widział piękno w liczbie, równości i harmonii części.</li>
+            <li>Pseudo-Dionizy Areopagita (ok. V/VI w.), przez którego przenika wpływ neoplatonizmu, mówi o pięknie jako o „harmonii i blasku” pochodzącym od Boga.</li>
+            <li>Albert Wielki, nauczyciel Tomasza, w komentarzu do Dionizego rozwinął ideę piękna jako blasku (<em>splendor</em>) formy jaśniejącej w materii.</li>
+          </ul>
+          <p>Tomasz łączy wątek „matematyczny” (proporcja) z wątkiem „świetlnym” (blask).</p>
+        </aside>
+      </section>
+
+      <!-- 5. Definicja piękna -->
+      <section>
+        <h2>Definicja piękna</h2>
+        <blockquote>
+          <p class="latin quote-big">„Pulchra enim dicuntur quae visa placent”</p>
+          <p>„Pięknymi nazywa się to, co oglądane się podoba”</p>
+          <span class="source">— <em>Summa theologiae</em> I, q. 5, a. 4 ad 1</span>
+        </blockquote>
+        <aside class="notes">
+          <p>To najczęściej cytowane zdanie Tomasza o pięknie. Warto zwrócić uwagę na dwa elementy:</p>
+          <ol>
+            <li><strong>„visa” – oglądane</strong>: chodzi szerzej o <em>poznanie</em>, ujęcie przez zmysły i intelekt, nie tylko o wzrok. W innym miejscu Tomasz pisze o „oglądzie lub poznaniu” (<em>aspectus seu cognitio</em>).</li>
+            <li><strong>„placent” – podobają się</strong>: piękno daje przyjemność, ale jest to przyjemność płynąca z samego poznania, a nie z posiadania czy używania rzeczy.</li>
+          </ol>
+          <p>Uwaga interpretacyjna: to nie jest definicja subiektywistyczna. Tomasz nie mówi, że coś jest piękne, <em>bo</em> się podoba. Rzecz się podoba, bo ma obiektywne cechy – o nich za chwilę (trzy warunki piękna).</p>
+        </aside>
+      </section>
+
+      <!-- 6. Piękno a dobro -->
+      <section>
+        <h2>Piękno a dobro</h2>
+        <table>
+          <thead>
+            <tr><th>Dobro</th><th>Piękno</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>dotyczy <strong>pożądania</strong></td><td>dotyczy <strong>poznania</strong></td></tr>
+            <tr><td>chcę to mieć</td><td>cieszy mnie samo oglądanie</td></tr>
+          </tbody>
+        </table>
+        <p class="fragment" style="margin-top:1.2em">W rzeczy to samo – różni się <em>ujęciem</em></p>
+        <aside class="notes">
+          <p>Tomasz pisze, że piękno i dobro „w podmiocie są tym samym”, ale „różnią się pojęciowo” (<em>ratione differunt</em>). Dobro odnosi się do woli – jest czymś, do czego dążymy, co chcemy posiadać. Piękno odnosi się do władzy poznawczej.</p>
+          <p>W <em>Summie</em> I-II, q. 27, a. 1 ad 3 Tomasz precyzuje: dobro to to, co po prostu podoba się pożądaniu, a piękno to to, czego <em>samo ujęcie</em> się podoba. Piękno „dodaje” do dobra odniesienie do poznania.</p>
+          <p>Przykład do powiedzenia: jabłko jako dobro – chcę je zjeść. Jabłko na obrazie martwej natury – cieszy mnie samo patrzenie, nie chcę go zjeść. Ten pomysł przypomina późniejszą koncepcję „bezinteresownego upodobania” u Kanta, choć u Tomasza ma zupełnie inne, metafizyczne podstawy.</p>
+        </aside>
+      </section>
+
+      <!-- 7. Trzy warunki piękna -->
+      <section>
+        <h2>Trzy warunki piękna</h2>
+        <div class="cols cols-3">
+          <div class="card fragment">
+            <svg class="icon" aria-hidden="true"><use href="#ico-integritas"/></svg>
+            <h3>1. Integritas</h3>
+            <p>całość, doskonałość</p>
+          </div>
+          <div class="card fragment">
+            <svg class="icon" aria-hidden="true"><use href="#ico-proportio"/></svg>
+            <h3>2. Proportio</h3>
+            <p>właściwa proporcja, harmonia</p>
+          </div>
+          <div class="card fragment">
+            <svg class="icon" aria-hidden="true"><use href="#ico-claritas"/></svg>
+            <h3>3. Claritas</h3>
+            <p>jasność, blask</p>
+          </div>
+        </div>
+        <span class="source">— <em>Summa theologiae</em> I, q. 39, a. 8</span>
+        <aside class="notes">
+          <p>To serce koncepcji Tomasza. Cytat: „Do piękna wymaga się trzech rzeczy. Po pierwsze integralności, czyli doskonałości – to bowiem, co jest niepełne, jest przez to samo brzydkie. Następnie należytej proporcji, czyli współbrzmienia. I wreszcie jasności – dlatego rzeczy o żywej barwie nazywa się pięknymi”.</p>
+          <p>Ciekawostka kontekstowa: ten fragment pochodzi z rozważań o Trójcy Świętej. Tomasz pyta, dlaczego piękno przypisuje się szczególnie Synowi. Odpowiada, że Syn ma pełną naturę Ojca (integritas), jest Jego doskonałym obrazem (proportio) i jest Słowem, czyli „światłem i blaskiem intelektu” (claritas). Najważniejsza teoria piękna w średniowieczu pojawia się więc niejako „przy okazji” teologii.</p>
+          <p>Na kolejnych slajdach omówimy każdy warunek osobno.</p>
+        </aside>
+      </section>
+
+      <!-- 8. Integritas -->
+      <section>
+        <p class="kicker">Warunek 1 z 3</p>
+        <h2>Integritas <span class="muted" style="font-size:0.6em">(całość)</span></h2>
+        <div class="cols cols-text-art">
+          <div>
+            <p>Rzecz piękna to rzecz <strong>pełna</strong></p>
+            <blockquote style="width:100%">
+              <p class="latin">„Quae enim diminuta sunt, hoc ipso turpia sunt”</p>
+              <p class="small">„Co niepełne – to przez to samo brzydkie”</p>
+            </blockquote>
+          </div>
+          <svg class="art" viewBox="0 0 120 160" role="img" aria-label="Pęknięta waza">
+            <path d="M45 10 H75 V22 C75 30 95 40 98 70 C101 105 85 135 70 148 H50 C35 135 19 105 22 70 C25 40 45 30 45 22 Z"
+                  fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M40 152 H80" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M28 60 C50 64 70 64 92 60" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.6"/>
+            <path d="M24 92 C50 97 70 97 96 92" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.6"/>
+            <polyline points="64,22 57,46 67,62 55,84 65,101 57,121 62,146" fill="none" stroke="#a8324a" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <aside class="notes">
+          <p>Integralność oznacza, że rzeczy nie brakuje niczego, co powinna mieć zgodnie ze swoją naturą. Człowiek bez ręki czy zniszczony posąg są – w tym sensie – mniej piękne, bo czegoś im brakuje.</p>
+          <p>Ważne: nie chodzi o „mieć jak najwięcej”, tylko o pełnię <em>względem tego, czym rzecz ma być</em>. Miarą jest forma, czyli natura rzeczy. Brzydota jest więc czymś w rodzaju braku – podobnie jak zło u Tomasza jest brakiem dobra.</p>
+          <p>Można zapytać słuchaczy: co z Nike z Samotraki? Dziś uważamy ją za piękną mimo braków – to dobry punkt do dyskusji na końcu.</p>
+        </aside>
+      </section>
+
+      <!-- 9. Proportio -->
+      <section>
+        <p class="kicker">Warunek 2 z 3</p>
+        <h2>Proportio <span class="muted" style="font-size:0.6em">(harmonia)</span></h2>
+        <div class="cols cols-text-art">
+          <ul>
+            <li class="fragment">Ład części względem siebie</li>
+            <li class="fragment">Dopasowanie do celu</li>
+            <li class="fragment">Zgodność rzeczy z poznającym</li>
+          </ul>
+          <svg class="art" style="max-height:260px" aria-hidden="true"><use href="#ico-proportio"/></svg>
+        </div>
+        <p class="callout fragment">Piła ze szkła? Piękniejszy materiał – gorsza piła</p>
+        <aside class="notes">
+          <p>Proporcja ma u Tomasza kilka znaczeń:</p>
+          <ol>
+            <li><strong>Wewnętrzny ład</strong> – właściwy stosunek części do siebie i do całości (np. proporcje ciała, harmonia w muzyce). Grafika: proporcje pitagorejskie 1 : 3/4 : 2/3 : 1/2 – kwarta, kwinta, oktawa.</li>
+            <li><strong>Dopasowanie do celu</strong> – w <em>Summie</em> I, q. 91, a. 3 Tomasz daje przykład: rzemieślnik robi piłę z żelaza, a nie ze szkła, choć szkło jest „piękniejszym materiałem” – bo takie piękno przeszkadzałoby w celu, którym jest cięcie. Forma ma być najlepsza nie „po prostu”, ale w odniesieniu do celu.</li>
+            <li><strong>Proporcja między rzeczą a poznającym</strong> – zmysły cieszą się rzeczami dobrze uporządkowanymi, „jak czymś do siebie podobnym”, bo zmysł sam jest „pewnego rodzaju porządkiem/racją” (I, q. 5, a. 4 ad 1). Coś za jasne czy za głośne nie jest piękne, bo przekracza naszą miarę.</li>
+          </ol>
+          <p>Proporcja dotyczy też rzeczy duchowych – np. dobrze uporządkowanego życia moralnego.</p>
+        </aside>
+      </section>
+
+      <!-- 10. Claritas -->
+      <section>
+        <p class="kicker">Warunek 3 z 3</p>
+        <h2>Claritas <span class="muted" style="font-size:0.6em">(blask)</span></h2>
+        <div class="cols cols-text-art">
+          <ul>
+            <li class="fragment">Dosłownie: światło, żywa barwa</li>
+            <li class="fragment">Głębiej: <strong>forma, która „prześwieca”</strong> przez materię</li>
+            <li class="fragment">Rzecz staje się czytelna dla umysłu</li>
+          </ul>
+          <svg class="art" style="max-height:280px" aria-hidden="true"><use href="#ico-claritas"/></svg>
+        </div>
+        <aside class="notes">
+          <p>Tomasz podaje prosty przykład: pięknymi nazywamy rzeczy o „żywej, lśniącej barwie” (<em>color nitidus</em>). Średniowiecze uwielbiało światło i jasne kolory – pomyślmy o witrażach gotyckich katedr czy złocie w iluminowanych rękopisach.</p>
+          <p>Ale <em>claritas</em> ma też sens głębszy, metafizyczny. Forma rzeczy (to, czym ona jest) „promieniuje” i staje się dostępna dla poznania. Umberto Eco interpretował claritas jako zdolność rzeczy do wyrażania i ukazywania swojej natury – jej „komunikatywność” wobec intelektu.</p>
+          <p>Istnieje też claritas duchowa: blask rozumu i cnoty. Z tego powodu Tomasz może mówić o pięknie duszy, wiedzy czy dobrego czynu, a w najwyższym stopniu – o pięknie Boga.</p>
+        </aside>
+      </section>
+
+      <!-- 11. Zmysły piękna -->
+      <section>
+        <h2>Zmysły piękna</h2>
+        <div class="cols cols-2">
+          <div class="card yes">
+            <div class="mark yes">✓</div>
+            <h3>Wzrok i słuch</h3>
+            <p>piękne widoki, piękne dźwięki</p>
+          </div>
+          <div class="card no">
+            <div class="mark no">✗</div>
+            <h3>Smak i węch</h3>
+            <p>nie mówimy o „pięknym smaku”</p>
+          </div>
+        </div>
+        <p class="fragment" style="margin-top:1em">Dlaczego? Bo piękno wiąże się z <strong>poznaniem</strong></p>
+        <aside class="notes">
+          <p>Tomasz zauważa (I-II, q. 27, a. 1 ad 3), że słowa „piękny” używamy w odniesieniu do rzeczy widzialnych i dźwięków, ale nie mówimy o „pięknych smakach” czy „pięknych zapachach”. Wyjaśnienie: wzrok i słuch są „najbardziej poznawcze” i najbardziej „służą rozumowi”. Smak i węch są bardziej związane z użyciem i przyjemnością cielesną.</p>
+          <p>To potwierdza tezę, że piękno należy do porządku poznania, a nie pożądania. Można tu wspomnieć, że ta hierarchia zmysłów ma korzenie u Platona i Arystotelesa, i zapytać słuchaczy, czy ona dziś wciąż obowiązuje (np. „piękny zapach perfum”, sztuka kulinarna).</p>
+        </aside>
+      </section>
+
+      <!-- 12. Piękno duchowe -->
+      <section>
+        <h2>Piękno duchowe</h2>
+        <p>Piękno to nie tylko ciała i rzeczy</p>
+        <ul>
+          <li class="fragment">piękno cnoty</li>
+          <li class="fragment">piękno rozumu</li>
+          <li class="fragment">piękno dobrze przeżytego życia</li>
+        </ul>
+        <p class="latin small fragment">pulchritudo spiritualis</p>
+        <aside class="notes">
+          <p>W <em>Summie</em> II-II, q. 145, a. 2 Tomasz pisze o „pięknie duchowym” (<em>pulchritudo spiritualis</em>): polega ono na tym, że postępowanie człowieka jest „dobrze uporządkowane według duchowego blasku rozumu”. Widać, że stosuje tu te same kategorie: proporcję i claritas.</p>
+          <p>Piękno duchowe Tomasz łączy z tym, co szlachetne/godziwe (<em>honestum</em>). Piękno duchowe stoi wyżej niż cielesne. Dlatego np. cnota umiarkowania jest piękna – porządkuje to, co w człowieku najbardziej „zwierzęce”, przez światło rozumu.</p>
+          <p>To pokazuje, że dla Tomasza estetyka, etyka i metafizyka nie są oddzielnymi dziedzinami.</p>
+        </aside>
+      </section>
+
+      <!-- 13. Bóg jako źródło piękna -->
+      <section>
+        <h2>Bóg jako źródło piękna</h2>
+        <div class="flow">
+          <div class="step">Bóg = <strong>Piękno samo w sobie</strong></div>
+          <div class="arrow fragment" data-fragment-index="1">▼</div>
+          <div class="step fragment" data-fragment-index="1">Piękno stworzeń to <strong>uczestnictwo</strong> w pięknie Boga</div>
+          <div class="arrow fragment" data-fragment-index="2">▼</div>
+          <div class="step fragment" data-fragment-index="2">Piękno budzi <strong>miłość</strong></div>
+        </div>
+        <aside class="notes">
+          <p>W <em>Komentarzu do „Imion Bożych”</em> Tomasz, idąc za Pseudo-Dionizym, nazywa Boga „nad-pięknym” (<em>superpulcher</em>) i przyczyną harmonii oraz blasku wszystkich rzeczy. Piękno stworzeń jest „podobieństwem boskiego piękna uczestniczonym w rzeczach”.</p>
+          <p>Kluczowe pojęcie: <strong>partycypacja</strong> (uczestnictwo). Rzeczy są piękne w takim stopniu, w jakim odbijają doskonałość Boga.</p>
+          <p>Ważny wniosek: piękno jest <em>przyczyną miłości</em> – kochamy to, co dobre i piękne. Piękno przyciąga, porusza i prowadzi ku swojemu źródłu. Dlatego kontemplacja piękna świata może być drogą do Boga.</p>
+        </aside>
+      </section>
+
+      <!-- 14. Transcendentalia -->
+      <section>
+        <h2>Czy piękno jest transcendentalium?</h2>
+        <p class="muted small">Transcendentalia – własności każdego bytu jako bytu:</p>
+        <div class="chips">
+          <span class="chip">byt</span>
+          <span class="chip">jedno</span>
+          <span class="chip">prawda</span>
+          <span class="chip">dobro</span>
+          <span class="chip">…</span>
+        </div>
+        <div class="chips fragment" style="margin-top:0.8em">
+          <span class="chip question">…a piękno?</span>
+        </div>
+        <p class="fragment" style="margin-top:1em">Spór interpretatorów trwa</p>
+        <aside class="notes">
+          <p>Transcendentalia to najogólniejsze własności przysługujące każdemu bytowi jako bytowi: byt, rzecz, jedno, coś, prawda, dobro. Każdy byt jest – w pewnym sensie – jedny, prawdziwy i dobry.</p>
+          <p>Problem: Tomasz w swojej klasycznej liście transcendentaliów (<em>De veritate</em> q. 1, a. 1) <strong>nie wymienia piękna</strong>. Mimo to wielu tomistów XX w. (np. Jacques Maritain) uznało piękno za transcendentalium – „blask wszystkich transcendentaliów razem wziętych”.</p>
+          <p>Inni badacze, np. Jan Aertsen, twierdzą, że u Tomasza piękno nie jest osobnym transcendentalium, lecz odmianą dobra (dobra w odniesieniu do poznania). Warto pokazać, że to otwarty spór interpretacyjny, a nie rozstrzygnięta kwestia.</p>
+        </aside>
+      </section>
+
+      <!-- 15. Sztuka (ars) -->
+      <section>
+        <h2>Sztuka <span class="latin">(ars)</span></h2>
+        <blockquote>
+          <p class="latin">Ars est recta ratio factibilium</p>
+          <p class="small">Sztuka = właściwa reguła wytwarzania</p>
+        </blockquote>
+        <ul>
+          <li class="fragment">Ocenia się <strong>dzieło</strong>, nie intencje artysty</li>
+          <li class="fragment">Sztuka <strong>naśladuje naturę</strong></li>
+        </ul>
+        <aside class="notes">
+          <p>Dla Tomasza „sztuka” (<em>ars</em>) to nie to samo co nasze „sztuki piękne”. Ars to cnota intelektu praktycznego – umiejętność dobrego wytwarzania czegokolwiek: buta, domu, statku, poematu (I-II, q. 57, a. 4). Podział na „sztuki piękne” i rzemiosło jest nowożytny (XVIII w.). Średniowiecze dzieliło sztuki na wyzwolone i mechaniczne.</p>
+          <p>Dwa ważne punkty:</p>
+          <ol>
+            <li>„Do chwały artysty jako artysty nie należy to, z jaką wolą wykonuje dzieło, lecz to, jakie jest dzieło” (I-II, q. 57, a. 3). Sztuka jest oceniana wg jakości wytworu – odróżnia ją to od roztropności, gdzie liczy się dobro działającego.</li>
+            <li>„Sztuka naśladuje naturę” (<em>ars imitatur naturam</em>) – formuła arystotelesowska.</li>
+          </ol>
+          <p>Ciekawostka: Tomasz zauważa, że obraz nazywa się pięknym, gdy doskonale przedstawia rzecz, <em>nawet jeśli ta rzecz jest brzydka</em> (I, q. 39, a. 8). Piękno przedstawienia ≠ piękno przedmiotu.</p>
+        </aside>
+      </section>
+
+      <!-- 16. Recepcja -->
+      <section>
+        <h2>Recepcja</h2>
+        <div class="cols cols-2">
+          <div class="card fragment">
+            <h3>J. Maritain</h3>
+            <p><em>Art et scolastique</em> (1920)</p>
+          </div>
+          <div class="card fragment">
+            <h3>J. Joyce</h3>
+            <p><em>Portret artysty z czasów młodości</em></p>
+          </div>
+          <div class="card fragment">
+            <h3>U. Eco</h3>
+            <p>praca doktorska o estetyce Tomasza</p>
+          </div>
+          <div class="card fragment">
+            <h3>W. Tatarkiewicz</h3>
+            <p><em>Historia estetyki</em></p>
+          </div>
+        </div>
+        <aside class="notes">
+          <p>Koncepcja Tomasza okazała się bardzo żywotna w XX wieku:</p>
+          <ul>
+            <li><strong>Jacques Maritain</strong> w <em>Art et scolastique</em> zastosował tomistyczne pojęcia do sztuki nowoczesnej; jego książka wpłynęła na wielu artystów.</li>
+            <li><strong>James Joyce</strong> – bohater <em>Portretu artysty z czasów młodości</em>, Stephen Dedalus, buduje własną teorię estetyczną na trzech warunkach Tomasza (po angielsku: <em>wholeness, harmony, radiance</em> – całość, harmonia, blask). To chyba najbardziej znane „literackie” użycie Tomasza.</li>
+            <li><strong>Umberto Eco</strong> napisał pracę doktorską o problemie estetycznym u Tomasza (wyd. 1956, ang. <em>The Aesthetics of Thomas Aquinas</em>, 1988). Później rozwinął temat w <em>Sztuce i pięknie w średniowieczu</em>.</li>
+            <li><strong>Władysław Tatarkiewicz</strong> omawia Tomasza w II tomie <em>Historii estetyki</em> (<em>Estetyka średniowieczna</em>) – dobre źródło po polsku.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <!-- 17. Podsumowanie -->
+      <section>
+        <h2>Podsumowanie</h2>
+        <ul>
+          <li class="fragment">Piękno = to, czego <strong>poznanie</strong> cieszy</li>
+          <li class="fragment">Warunki: <strong>całość, proporcja, blask</strong></li>
+          <li class="fragment">Piękno jest <strong>obiektywne</strong>, zakorzenione w formie</li>
+          <li class="fragment">Źródło wszelkiego piękna: <strong>Bóg</strong></li>
+        </ul>
+        <aside class="notes">
+          <p>Krótkie zebranie najważniejszych tez:</p>
+          <ol>
+            <li>Piękno łączy się z poznaniem, a nie z pożądaniem – cieszy samo ujęcie rzeczy.</li>
+            <li>Ma trzy obiektywne warunki: integritas, proportio, claritas.</li>
+            <li>Nie jest kwestią gustu – rzecz podoba się, bo jest uporządkowana i pełna, a nie odwrotnie.</li>
+            <li>Piękno ma wymiar zmysłowy, duchowy i boski; piękno świata jest odbiciem piękna Boga.</li>
+          </ol>
+          <p>Ostatnia myśl: choć Tomasz poświęcił pięknu niewiele miejsca, jego kilka zdań stało się jedną z najbardziej wpływowych teorii piękna w historii filozofii.</p>
+        </aside>
+      </section>
+
+      <!-- 18. Pytania do dyskusji -->
+      <section>
+        <svg class="rose-bg" aria-hidden="true"><use href="#rose-window"/></svg>
+        <h2>Pytania do dyskusji</h2>
+        <ul>
+          <li>Czy piękno może być obiektywne?</li>
+          <li>Czy brak (np. Nike z Samotraki) zawsze oznacza brzydotę?</li>
+          <li>Czy da się mówić o „pięknym smaku”?</li>
+          <li>Czy sztukę współczesną da się ocenić kategoriami Tomasza?</li>
+        </ul>
+        <p class="latin fragment" style="margin-top:1em">Dziękuję za uwagę</p>
+        <aside class="notes">
+          <p>Zaproszenie słuchaczy do dyskusji. Jeśli nikt nie zabiera głosu, można zacząć od pytania o Nike z Samotraki: czy jej fragmentaryczność to wada, czy dziś właśnie ona stanowi o jej pięknie?</p>
+          <p>Można też odwołać się do sztuki współczesnej (np. <em>Fontanna</em> Duchampa) – czy spełnia warunki integritas, proportio, claritas? A może pokazuje, że nowoczesne pojęcie sztuki zerwało z klasyczną teorią piękna?</p>
+          <p>Podziękowanie za uwagę.</p>
+        </aside>
+      </section>
+
+      <!-- Bibliografia -->
+      <section>
+        <h2>Bibliografia</h2>
+        <ul class="biblio">
+          <li>Tomasz z Akwinu, <em>Summa theologiae</em>: I, q. 5, a. 4; I, q. 39, a. 8; I-II, q. 27, a. 1; I-II, q. 57; II-II, q. 145, a. 2</li>
+          <li>Tomasz z Akwinu, <em>In librum Beati Dionysii De divinis nominibus expositio</em>, c. 4, lect. 5</li>
+          <li>U. Eco, <em>The Aesthetics of Thomas Aquinas</em>, Harvard UP 1988</li>
+          <li>U. Eco, <em>Sztuka i piękno w średniowieczu</em>, Znak</li>
+          <li>W. Tatarkiewicz, <em>Historia estetyki</em>, t. II: <em>Estetyka średniowieczna</em></li>
+          <li>J. Maritain, <em>Art et scolastique</em>, 1920</li>
+          <li>J. A. Aertsen, „Beauty in the Middle Ages: A Forgotten Transcendental?”, <em>Medieval Philosophy and Theology</em> 1 (1991)</li>
+        </ul>
+        <aside class="notes">
+          <p>Slajd nie musi być omawiany – wystarczy go pokazać na końcu. Polski przekład <em>Summy teologicznej</em> to m.in. wielotomowe wydanie londyńskie (Veritas). Przed oddaniem prezentacji warto sprawdzić dokładne dane wydań, z których korzysta grupa.</p>
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1280,
+      height: 720,
+      hash: true,
+      slideNumber: 'c/t',
+      transition: 'fade',
+      backgroundTransition: 'fade',
+      center: true,
+      plugins: [ RevealNotes ]
+    });
+  </script>
+</body>
+</html>
